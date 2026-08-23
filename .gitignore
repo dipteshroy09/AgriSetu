@@ -1,0 +1,69 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+venv/
+env/
+.env
+.venv/
+
+# ==============================
+# Node / JS
+# ==============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+.next/
+out/
+dist/
+
+# ==============================
+# Agent / AI Tools
+# ==============================
+.agent/
+.gemini/
+
+# ==============================
+# OS Files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# IDEs & Editors
+# ==============================
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+
+# ==============================
+# Logs & Temp
+# ==============================
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# ==============================
+# Environment Variables
+# ==============================
+.env
+.env.local
+.env.*.local
